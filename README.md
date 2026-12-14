@@ -5,6 +5,7 @@
 
 ## 보기
 
+- **온라인**: https://pages.euiyun.com/just-build-it/ — `main`에 올리면 GitHub Actions가 `node build.mjs`로 빌드해서 GitHub Pages에 배포합니다(`.github/workflows/pages.yml`).
 - **발표할 때**: `dist/index.html`을 Chrome에서 엽니다. 글꼴 · 스크린샷 · 코드가 전부 한 파일에 들어 있어서 인터넷 없이 돌아갑니다.
 - **고칠 때**: `src/`를 정적 서버로 띄웁니다. 예: `cd src && python3 -m http.server 8931` 후 `http://127.0.0.1:8931/`
   - `#/장면/비트` 주소로 바로 이동합니다(1부터 셉니다). 예: `#/9/2`
