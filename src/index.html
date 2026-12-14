@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>바이브 코딩, 어디까지 해봤니?</title>
+<meta name="claude:search" content="1시간짜리 발표를 위한 움직이는 슬라이드 덱 「바이브 코딩, 어디까지 해봤니?」. 방향키나 클릭으로 한 비트씩 넘기면, 지루한 사내 보고서 양식에서 시작해 해 질 녘부터 밤새 산을 올라 해돋이에 정상에 닿는 이야기로 퇴근 후에 만든 개인 프로젝트들을 보여 준다. WebGL로 그린 산과 별, 웨이퍼, 풍등, 커밋 수로 세운 밤의 도시 같은 전체 화면 장면과 발표자 노트가 들어 있다. 프레젠테이션, 키노트, 인터랙티브 슬라이드쇼.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="stage" tabindex="0" aria-label="발표 화면"></canvas>
+<div id="notes" class="glass" hidden><p id="note-text"></p><div id="note-meta"></div></div>
+<div id="over" hidden></div>
+<div id="help" class="glass" hidden>
+  <b>→ · Space · 클릭</b><span>다음</span>
+  <b>← · 왼쪽 클릭</b><span>이전 (애니메이션이 되감깁니다)</span>
+  <b>N</b><span>발표자 노트 · 경과 시간</span>
+  <b>W</b><span>발표자 창 (두 번째 화면용: 노트 · 다음 · 시간)</span>
+  <b>O · Esc</b><span>전체 보기</span>
+  <b>F</b><span>전체 화면</span>
+  <b>M</b><span>음소거</span>
+  <b>B</b><span>배경음악 켜기/끄기</span>
+  <b>P</b><span>진행 표시 켜기/끄기</span>
+  <b>A</b><span>자동 진행</span>
+  <b>.</b><span>화면 잠깐 끄기</span>
+  <b>Home · End</b><span>처음 · 끝</span>
+  <b>?</b><span>이 도움말</span>
+</div>
+<div id="toast" class="glass" hidden></div>
+<div id="load"><p>바이브 코딩, 어디까지 해봤니?</p><div class="bar"><i id="load-bar"></i></div></div>
+<script src="vendor/three.min.js"></script>
+<script src="engine/util.js"></script>
+<script src="engine/glsl.js"></script>
+<script src="engine/gfx.js"></script>
+<script src="engine/text.js"></script>
+<script src="engine/shapes.js"></script>
+<script src="engine/deck.js"></script>
+<script src="engine/transitions.js"></script>
+<script src="audio.js"></script>
+<script src="data.js"></script>
+<script src="build-info.js"></script>
+<script src="qr.js"></script>
+<script src="lib/kit.js"></script>
+<script src="lib/mountain.js"></script>
+<!--SCENES-->
+<script src="scenes/01-boring.js"></script>
+<script src="scenes/02-hands.js"></script>
+<script src="scenes/03-map.js"></script>
+<script src="scenes/04-c1-desk.js"></script>
+<script src="scenes/05-c2-links.js"></script>
+<script src="scenes/06-c3-world.js"></script>
+<script src="scenes/07-c4-service.js"></script>
+<script src="scenes/08-c5-night.js"></script>
+<script src="scenes/09-c6-wafer.js"></script>
+<script src="scenes/10-c7-lanterns.js"></script>
+<script src="scenes/11-numbers.js"></script>
+<script src="scenes/12-city.js"></script>
+<script src="scenes/13-why.js"></script>
+<script src="scenes/14-yours.js"></script>
+<script src="scenes/15-summit.js"></script>
+<script src="scenes/16-made.js"></script>
+<script src="scenes/17-end.js"></script>
+<script>Deck.start();</script>
+</body>
+</html>
