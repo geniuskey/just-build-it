@@ -4,7 +4,7 @@
 // 불이 꺼지듯 흰 바탕이 사라지고, 슬라이드의 글자들이 빛 알갱이가 되어 떠올랐다가 새 제목으로 모인다.
 (() => {
   const { clamp, lerp, ease, prog, rng } = Deck.util;
-  const PRESENTER = "S.LSI 김의윤 (DSDN Edwin)";   // 표지의 발표자 칸
+  const PRESENTER = "김의윤 (DSDN Edwin)";   // 표지의 발표자 칸
   const PROMPT = "너무 지루해. 퇴근하고도 코딩하고 싶어지게 다시 만들어 줘.";
   const TITLE = "바이브 코딩,\n어디까지 해봤니?";
   const SUB = "제가 올라가 본 데까지 보여 드리겠습니다";

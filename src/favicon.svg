@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- 해 뜰 때의 정상: 등산로(빛나는 능선)를 따라 올라가면 정상에 불빛 하나 -->
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#34397a"/><stop offset=".45" stop-color="#a8648c"/><stop offset=".85" stop-color="#ffb45e"/>
+    </linearGradient>
+    <linearGradient id="trail" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffcf8a"/><stop offset="1" stop-color="#fff3d6"/>
+    </linearGradient>
+    <clipPath id="tile"><rect width="64" height="64" rx="14"/></clipPath>
+  </defs>
+  <g clip-path="url(#tile)">
+    <rect width="64" height="64" fill="url(#sky)"/>
+    <circle cx="44" cy="17" r="12" fill="#ffd79a" opacity=".35"/>
+    <path d="M-4 57 L10 48 L18 46 L28 34 L35 32 L44 18 L68 60 V68 H-4 Z" fill="#14142c"/>
+    <path d="M-4 57 L10 48 L18 46 L28 34 L35 32 L44 18" fill="none" stroke="url(#trail)" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="44" cy="17" r="7.5" fill="#fff6e0"/>
+  </g>
+</svg>

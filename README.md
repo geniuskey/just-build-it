@@ -64,6 +64,7 @@
 ```
 build.mjs            src → dist/index.html 한 파일로 (글꼴 · 스크린샷 · 스크립트 인라인, src/build-info.js 생성)
 tools/qr.mjs         QR 행렬 → src/qr.js
+src/favicon.svg      탭 아이콘 (빌드 때 인라인) · apple-touch-icon.png은 같은 그림의 iOS 홈 화면용 180px
 src/engine/          덱 엔진 (boring-slide/vibe에서 가져옴: 비트 시계 · 글자 · 도형 · 패널 · 전환 · 후처리)
 src/audio.js         효과음 · 배경음악 (전부 Web Audio로 합성)
 src/data.js          작품 56개 · 커밋 통계 · 캠프
